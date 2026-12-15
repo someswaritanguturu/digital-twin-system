@@ -1,0 +1,6 @@
+{
+  "name": "Digital Twin Financial Shadow System",
+  "description": "A real-time predictive virtual profile shadowing user transactional activities to simulate risks and project future financial behavior with Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
